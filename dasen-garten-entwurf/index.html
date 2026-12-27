@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Dasen's Garten & Allround Service | Worben (Entwurf)</title>
+<meta name="description" content="Gartenunterhalt und Reinigung in Worben. Telefon 079 264 05 63.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LandscapingBusiness","name":"Dasen's Garten & Allround Service","telephone":"+41792640563","address":{"@type":"PostalAddress","streetAddress":"Bielstrasse 16","postalCode":"3252","addressLocality":"Worben","addressCountry":"CH"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%}h1,h2,h3,p{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.entwurf{background:#fff3a8;color:#3a3200;font:14px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center}
+.gelb{background:#fff3a8;color:#3a3200;padding:10px 14px;font-size:1rem;line-height:1.5}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center}summary::before{content:"+";width:1.4em}details[open] summary::before{content:"–"}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<style>
+a[href^="tel"]{white-space:nowrap}
+body{background:#2e7d32;color:#fff;font:18px/1.55 Impact,"Arial Narrow",sans-serif}p,summary,button,a{font-family:"Trebuchet MS",Arial,sans-serif}
+.s{position:relative;height:calc(100svh - 38px);min-height:560px;overflow:hidden;background:#8bc34a}#c{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
+h1{position:absolute;left:5vw;right:5vw;top:24px;font-size:clamp(3rem,15vw,10rem);line-height:.92;font-weight:400;color:#12380f;pointer-events:none;letter-spacing:-.01em}
+.u{position:absolute;left:0;right:0;bottom:0;background:#12380f;padding:16px 5vw 22px;display:grid;gap:12px}.z{display:flex;flex-wrap:wrap;gap:10px}.z>*{min-height:52px;padding:13px 20px;border:2px solid #fff;background:none;text-decoration:none;font-weight:700}.ruf{background:#fff!important;color:#12380f}
+main{background:#12380f;padding:9vh 5vw;display:grid;gap:34px;border-top:2px solid #8bc34a}@media(min-width:800px){main{grid-template-columns:repeat(3,1fr)}}h2{font-weight:400;font-size:clamp(2.2rem,7vw,3.6rem);line-height:1;margin-bottom:10px;color:#c5e89a}.fuss{background:#12380f;padding:0 5vw 40px}
+h1{right:auto;width:max-content;max-width:90vw;font-size:clamp(2.6rem,11vw,6rem);background:#ffeb3b;padding:8px 14px}
+</style></head><body><div class="entwurf"><b>Unverbindlicher Entwurf.</b> Dies ist nicht die offizielle Website von Dasen's Garten & Allround Service.</div>
+<div class="s"><canvas id="c" aria-hidden="true"></canvas><h1>Der Rasen ist fällig</h1><div class="u" id="u"><p id="t" aria-live="polite">Fahren Sie mit dem Finger quer übers Gras.</p><div class="z"><a class="ruf" href="tel:+41792640563">079 264 05 63</a><button id="k">Alles mähen lassen</button></div></div></div>
+<main><section><h2>Garten</h2><p>Gartenunterhalt durchs Jahr. Sagen Sie am Telefon, wie gross die Fläche ist und was stört.</p></section><section><h2>Reinigung</h2><p>Drinnen geht es weiter: Maic Dasen übernimmt auch Reinigungen.</p></section><section><h2>Worben</h2><p>Bielstrasse 16, 3252 Worben<br><a href="https://www.google.com/maps/dir/?api=1&destination=Bielstrasse%2016%2C%203252%20Worben">Route in Google Maps öffnen</a></p><p class="gelb" style="margin-top:16px"><b>Fehlt noch:</b> Welche Gartenarbeiten genau, Einzugsgebiet, Preise oder Stundenansatz, Fotos.</p></section></main>
+<script>const c=document.getElementById('c'),t=document.getElementById('t'),g=c.getContext('2d');let H=[],w,h,f=0;function z(){const d=devicePixelRatio||1;w=c.clientWidth;h=c.clientHeight-document.getElementById('u').offsetHeight;c.width=w*d;c.height=c.clientHeight*d;g.setTransform(d,0,0,d,0,0);H=[];for(let y=26;y<h+30;y+=15)for(let x=(y%2)*5;x<w+9;x+=9)H.push([x,y,0,Math.sin(x*7+y*3)]);m()}function m(){g.fillStyle='#8bc34a';g.fillRect(0,0,w,h+60);for(const b of H){if(b[2])continue;g.strokeStyle=b[3]>.3?'#33691e':b[3]>-.3?'#3f8a24':'#558b2f';g.lineWidth=3;g.beginPath();g.moveTo(b[0],b[1]);g.quadraticCurveTo(b[0]+b[3]*4,b[1]-15,b[0]+b[3]*11,b[1]-28);g.stroke()}}function s(x,y){let n=0;for(const b of H){if(!b[2]&&Math.abs(b[0]-x)<34&&Math.abs(b[1]-14-y)<34){b[2]=1;n++}}if(n){m();const p=Math.round(H.filter(b=>b[2]).length/H.length*100);t.textContent=p<97?p+' Prozent gemäht.':'Fertig. In Ihrem Garten macht das Maic Dasen.'}}c.onpointermove=e=>{const r=c.getBoundingClientRect();s(e.clientX-r.left,e.clientY-r.top)};c.onpointerdown=c.onpointermove;document.getElementById('k').onclick=()=>{if(f)return;f=1;let y=0;const i=()=>{for(const b of H)if(b[1]-28<y)b[2]=1;m();y+=26;if(y<h+60)requestAnimationFrame(i);else{f=0;t.textContent='Fertig. In Ihrem Garten macht das Maic Dasen.'}};i()};addEventListener('resize',z);z()</script>
+<footer class="fuss">
+<details><summary>Impressum</summary><p>Dasen's Garten & Allround Service, Bielstrasse 16, 3252 Worben. Telefon 079 264 05 63.<br>Entwurf von Rouven Kohler, nicht im Auftrag des Betriebs erstellt.</p></details>
+<details><summary>Datenschutz</summary><p>Diese Seite setzt keine Cookies und lädt nichts von Dritten. Der Entwurf liegt bei GitHub, dort wird beim Aufruf die IP-Adresse verarbeitet.</p></details>
+</footer>
+</body>
+</html>
