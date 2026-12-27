@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Plattenleger in Gerolfingen | Roland Burri (Entwurf)</title>
+<meta name="description" content="Keramische Wand- und Bodenbeläge, Roland Burri, Gerolfingen. Telefon 032 396 11 11.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Roland Burri Keramische Wand- und Bodenbeläge","telephone":"+41323961111","address":{"@type":"PostalAddress","streetAddress":"Waldrain 5","postalCode":"2575","addressLocality":"Gerolfingen","addressCountry":"CH"}}</script>
+<style>
+a[href^="tel"]{white-space:nowrap}
+*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%}h1,h2,h3,p{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.entwurf{background:#fff3a8;color:#3a3200;font:14px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center}
+.gelb{background:#fff3a8;color:#3a3200;padding:10px 14px;font-size:1rem;line-height:1.5}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center}summary::before{content:"+";width:1.4em}details[open] summary::before{content:"–"}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<style>
+body{background:#e9e4da;color:#14304a;font:18px/1.55 "Gill Sans MT","Gill Sans",Calibri,sans-serif}
+.boden{position:relative;height:calc(100svh - 38px);min-height:520px;overflow:hidden;background:#cfc8ba}
+#p{position:absolute;inset:0;align-content:start;display:grid;gap:3px;grid-template-columns:repeat(auto-fill,minmax(clamp(74px,12vw,132px),1fr))}
+#p button{aspect-ratio:1;border:0;padding:0;background:#f7f4ec;transition:transform .35s}#p svg{width:100%;height:100%;pointer-events:none}
+.karte{position:absolute;left:5vw;bottom:5vw;right:5vw;max-width:560px;background:#14304a;color:#fff;padding:24px 26px}h1{font-size:clamp(2rem,6.5vw,3.5rem);line-height:1.02;font-weight:700;margin-bottom:10px}.karte a{display:inline-block;font-size:1.4rem;margin-top:12px}
+.w{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.w button{background:none;border:2px solid #fff;padding:8px 14px;min-height:44px}
+main{padding:9vh 5vw;display:grid;gap:34px}@media(min-width:800px){main{grid-template-columns:1fr 1fr 1fr}}h2{font-size:1.9rem;line-height:1.1;margin-bottom:8px}.fuss{padding:0 5vw 40px}
+</style></head><body><div class="entwurf"><b>Unverbindlicher Entwurf.</b> Dies ist nicht die offizielle Website von Roland Burri Keramische Wand- und Bodenbeläge.</div>
+<div class="boden"><div id="p" role="group" aria-label="Platten, zum Drehen antippen"></div><div class="karte"><h1>Drehen Sie an den Platten.</h1><p>Roland Burri verlegt keramische Wand- und Bodenbeläge.</p><div class="w"><button data-m="0">Wellen</button><button data-m="1">Kreise</button><button data-m="2">Zufall</button></div><a href="tel:+41323961111">032 396 11 11</a></div></div>
+<main><section><h2>Boden</h2><p>Messen Sie Länge und Breite des Raums. Sagen Sie auch, was heute darunter liegt.</p></section><section><h2>Wand</h2><p>Bad oder Küche? Ein Foto mit den Anschlüssen hilft für das erste Gespräch.</p></section><section><h2>Gerolfingen</h2><p>Waldrain 5, 2575 Gerolfingen<br>Mobil <a href="tel:+41796325300">079 632 53 00</a><br><a href="https://www.google.com/maps/dir/?api=1&destination=Waldrain%205%2C%202575%20Gerolfingen">Route in Google Maps öffnen</a></p><p class="gelb" style="margin-top:16px"><b>Fehlt noch:</b> Fotos Ihrer Arbeiten, Einzugsgebiet und Zeiten fürs Telefon.</p></section></main>
+<script>
+const p=document.getElementById('p');let R=[],n=0,sp=1;const setz=(i,g)=>{R[i]=g;p.children[i].style.transform='rotate('+g+'deg)'};
+function muster(m){for(let i=0;i<n;i++){const x=i%sp,y=Math.floor(i/sp);setz(i,m==0?(x+y)%2*180:m==1?[0,90,270,180][x%2+y%2*2]+180:Math.floor(Math.random()*4)*90)}}
+function bau(){const g=getComputedStyle(p).gridTemplateColumns.split(' ');sp=g.length;const z=Math.ceil(p.clientHeight/parseFloat(g[0]));n=Math.min(260,sp*z);p.innerHTML=Array.from({length:n},(_,i)=>'<button aria-label="Platte '+(i+1)+' drehen"'+(i?' tabindex="-1"':'')+'><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h72A72 72 0 0 1 0 72z" fill="#1f6fa8"/><path d="M0 0h40A40 40 0 0 1 0 40z" fill="#f7f4ec"/><path d="M100 100H80a20 20 0 0 1 20-20z" fill="#e2793a"/></svg></button>').join('');muster(1)}
+p.onclick=e=>{const i=[...p.children].indexOf(e.target.closest('#p button'));if(i>=0)setz(i,R[i]+90)};document.querySelectorAll('.w button').forEach(b=>b.onclick=()=>muster(+b.dataset.m));let br=innerWidth;addEventListener('resize',()=>{if(innerWidth!=br){br=innerWidth;bau()}});bau();
+</script>
+<footer class="fuss">
+<details><summary>Impressum</summary><p>Roland Burri Keramische Wand- und Bodenbeläge, Waldrain 5, 2575 Gerolfingen. Telefon 032 396 11 11.<br>Entwurf von Rouven Kohler, nicht im Auftrag des Betriebs erstellt.</p></details>
+<details><summary>Datenschutz</summary><p>Diese Seite setzt keine Cookies und lädt nichts von Dritten. Der Entwurf liegt bei GitHub, dort wird beim Aufruf die IP-Adresse verarbeitet.</p></details>
+</footer>
+</body>
+</html>
