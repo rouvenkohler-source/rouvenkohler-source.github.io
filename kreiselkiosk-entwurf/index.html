@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Kiosk am Kreisel in Pieterlen | Kreiselkiosk (Entwurf)</title>
+<meta name="description" content="Kreiselkiosk an der Hauptstrasse 1 in Pieterlen. Telefon 078 721 93 79.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ConvenienceStore","name":"Kreiselkiosk","telephone":"+41787219379","address":{"@type":"PostalAddress","streetAddress":"Hauptstrasse 1","postalCode":"2542","addressLocality":"Pieterlen","addressCountry":"CH"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%}h1,h2,h3,p{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.entwurf{background:#fff3a8;color:#3a3200;font:14px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center}
+.gelb{background:#fff3a8;color:#3a3200;padding:10px 14px;font-size:1rem;line-height:1.5}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center}summary::before{content:"+";width:1.4em}details[open] summary::before{content:"–"}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<style>
+a[href^="tel"]{white-space:nowrap}
+body{background:#4a8f3c;color:#fff;font:700 18px/1.5 "Trebuchet MS",Verdana,sans-serif}
+.platz{min-height:calc(100svh - 38px);display:grid;place-items:center;align-content:center;gap:20px;padding:20px 12px;overflow:hidden;text-align:center}
+.kr{position:relative;width:min(92vw,68svh);aspect-ratio:1;border-radius:50%;background:#3b3f45;touch-action:none;cursor:grab}
+.kr::before{content:"";position:absolute;inset:3%;border-radius:50%;border:4px dashed #fff}.insel{position:absolute;inset:26%;border-radius:50%;background:#ffd028;color:#23262b;display:grid;place-content:center;padding:6%}h1{font-size:clamp(1.25rem,5.4vmin,2.6rem);line-height:1;letter-spacing:-.03em}.insel a{font-size:clamp(.9rem,2.8vmin,1.2rem);margin-top:8px}
+#ring{position:absolute;inset:0}#ring div{position:absolute;left:50%;top:50%;width:0;height:0}#ring span{position:absolute;transform:translate(-50%,-50%);font-size:clamp(.82rem,2.7vmin,1.2rem);background:#0b5bb5;border-radius:8px;padding:5px 9px;white-space:nowrap}#ring .auto{background:none;padding:0}
+#g{background:#23262b;color:#fff;border:0;border-radius:30px;padding:14px 24px;min-height:48px}
+main{background:#fff;color:#23262b;padding:8vh 6vw;display:grid;gap:30px;font-weight:400}@media(min-width:760px){main{grid-template-columns:1fr 1fr}}h2{font-size:2rem;line-height:1.1;margin-bottom:10px}.fuss{background:#fff;color:#23262b;padding:0 6vw 40px;font-weight:400}
+</style></head><body><div class="entwurf"><b>Unverbindlicher Entwurf.</b> Dies ist nicht die offizielle Website von Kreiselkiosk.</div>
+<div class="platz"><div class="kr" id="k"><div id="ring"></div><div class="insel"><h1>Kreisel&shy;kiosk</h1><a href="tel:+41787219379">078 721 93 79</a></div></div><p id="t" aria-live="polite">Drehen Sie eine Runde.</p><button id="g">Gas geben</button></div>
+<main><section><h2>Ausfahrt Kiosk</h2><p>Hauptstrasse 1, 2542 Pieterlen<br><a href="https://www.google.com/maps/dir/?api=1&destination=Hauptstrasse%201%2C%202542%20Pieterlen">Route in Google Maps öffnen</a></p></section><section><h2>Haben Sie das?</h2><p>Fragen Sie kurz nach: <a href="tel:+41787219379">078 721 93 79</a></p><p class="gelb" style="margin-top:16px"><b>Bitte bestätigen:</b> Die Schilder im Kreisel sind Vorschläge. Was führen Sie, und wann ist offen?</p><p style="margin-top:14px">Kein Verkauf von Bier und Wein an Personen unter 16 Jahren, kein Verkauf von Spirituosen unter 18 Jahren.</p></section></main>
+<script>const k=document.getElementById('k'),R=document.getElementById('ring'),t=document.getElementById('t'),W=['Kaffee','Zeitung','Getränke','Glace','Snacks','Lose'];let w=0,l=null,ges=0;const el=W.map(x=>{const s=document.createElement('span');s.textContent=x;R.append(s);return s});
+function z(){const r=k.clientWidth*.375;el.forEach((s,i)=>{const a=(w+i*60)*Math.PI/180;s.style.left=50+Math.cos(a)*r/k.clientWidth*100+'%';s.style.top=50+Math.sin(a)*r/k.clientWidth*100+'%'})}
+function d(x){w+=x;ges+=x;const n=Math.floor(Math.abs(ges)/360);t.textContent=n==0?'Drehen Sie eine Runde.':n==1?'Eine Runde gedreht. Jetzt rausfahren?':n+' Runden. Der Kiosk ist immer noch da.';z()}
+const g=e=>{const b=k.getBoundingClientRect();return Math.atan2(e.clientY-b.top-b.height/2,e.clientX-b.left-b.width/2)*180/Math.PI};k.onpointerdown=e=>{if(e.target.closest('a'))return;l=g(e);k.setPointerCapture(e.pointerId)};k.onpointermove=e=>{if(l===null)return;let x=g(e)-l;if(x>180)x-=360;if(x<-180)x+=360;l+=x;if(l>180)l-=360;if(l<-180)l+=360;d(-0+x)};k.onpointerup=k.onpointercancel=()=>l=null;
+document.getElementById('g').onclick=()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return d(-360);let n=0;const f=()=>{d(-6);if(++n<60)requestAnimationFrame(f)};f()};z()</script>
+<footer class="fuss">
+<details><summary>Impressum</summary><p>Kreiselkiosk, Hauptstrasse 1, 2542 Pieterlen. Telefon 078 721 93 79.<br>Entwurf von Rouven Kohler, nicht im Auftrag des Betriebs erstellt.</p></details>
+<details><summary>Datenschutz</summary><p>Diese Seite setzt keine Cookies und lädt nichts von Dritten. Der Entwurf liegt bei GitHub, dort wird beim Aufruf die IP-Adresse verarbeitet.</p></details>
+</footer>
+</body>
+</html>
