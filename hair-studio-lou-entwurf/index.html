@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Coiffeur in Pieterlen | Hair Studio Lou (Entwurf)</title>
+<meta name="description" content="Haare, Bart und Augenbrauen an der Bahnhofstrasse 4 in Pieterlen. Telefon 032 377 11 85.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Hair Studio Lou GmbH","telephone":"+41323771185","address":{"@type":"PostalAddress","streetAddress":"Bahnhofstrasse 4","postalCode":"2542","addressLocality":"Pieterlen","addressCountry":"CH"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%}h1,h2,h3,p{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.entwurf{background:#fff3a8;color:#3a3200;font:14px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center}
+.gelb{background:#fff3a8;color:#3a3200;padding:10px 14px;font-size:1rem;line-height:1.5}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center}summary::before{content:"+";width:1.4em}details[open] summary::before{content:"–"}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<style>
+a[href^="tel"]{white-space:nowrap}
+body{background:#f4b8c4;color:#3a0d2e;font:18px/1.6 Candara,Optima,"Segoe UI",sans-serif}
+.kopf{position:relative;height:calc(100svh - 38px);min-height:540px;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}.t{position:absolute;left:6vw;right:6vw;bottom:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+h1{position:absolute;left:6vw;bottom:112px;font:italic 400 clamp(3.4rem,17vw,11rem)/.82 "Bodoni MT","Didot","Times New Roman",serif;letter-spacing:-.05em}
+#f{background:#3a0d2e;color:#fff;border:0;border-radius:40px;padding:15px 26px;min-height:50px;touch-action:manipulation}.ruf{background:#fff;color:#3a0d2e;border-radius:40px;padding:14px 24px;text-decoration:none;font-weight:700}
+main{background:#3a0d2e;color:#fde8ec;padding:10vh 6vw;display:grid;gap:38px}@media(min-width:800px){main{grid-template-columns:repeat(3,1fr)}}h2{font:italic 400 2.7rem/1 "Bodoni MT",Didot,serif;margin-bottom:10px}.fuss{background:#3a0d2e;color:#fde8ec;padding:0 6vw 40px}
+</style></head><body><div class="entwurf"><b>Unverbindlicher Entwurf.</b> Dies ist nicht die offizielle Website von Hair Studio Lou GmbH.</div>
+<div class="kopf"><canvas id="c" aria-hidden="true"></canvas><h1>Hair Studio Lou</h1><div class="t"><button id="f">Föhn an</button><a class="ruf" href="tel:+41323771185">032 377 11 85</a></div></div>
+<main><section><h2>Haare</h2><p>Bringen Sie ein Foto mit, das Ihnen gefällt. Und eines, das Ihnen nicht gefällt.</p></section><section><h2>Bart, Brauen</h2><p>Beides geht auch ohne Haarschnitt. Sagen Sie es beim Anruf, dann passt die Zeit.</p></section><section><h2>Pieterlen</h2><p>Tara Lou Gerber und Team<br>Bahnhofstrasse 4, 2542 Pieterlen<br><a href="tel:+41323771185">032 377 11 85</a><br><a href="https://www.google.com/maps/dir/?api=1&destination=Bahnhofstrasse%204%2C%202542%20Pieterlen">Route in Google Maps öffnen</a></p><p class="gelb" style="margin-top:16px"><b>Fehlt noch:</b> Preise, Öffnungszeiten, Namen im Team und Fotos.</p></section></main>
+<script>const c=document.getElementById('c'),x=c.getContext('2d'),b=document.getElementById('f'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let an=0,w=0,z=0,B,H,lauf=0;function g(){const r=Math.min(2,devicePixelRatio||1);B=c.clientWidth;H=c.clientHeight;c.width=B*r;c.height=H*r;x.setTransform(r,0,0,r,0,0);m()}
+function m(){x.clearRect(0,0,B,H);const n=Math.round(B/9),F=['#6d1f3f','#93284f','#b8405f','#d9667a'];x.lineCap='round';for(let i=0;i<=n;i++){const X=i*B/n,L=H*(.5+.09*Math.sin(i*.7)),o=w*(B*.32+30*Math.sin(z*3+i*.35)),k=14*Math.sin(i*.5);x.strokeStyle=F[i%4];x.lineWidth=7;x.beginPath();x.moveTo(X,-10);x.bezierCurveTo(X+k,L*.4,X+k+o*.4,L*.75,X+o,L*(1-w*.28)+w*24*Math.sin(z*4+i));x.stroke()}}
+function s(){z+=.016;w+=(an-w)*.06;m();if(an||w>.004)requestAnimationFrame(s);else{w=0;lauf=0;m()}}b.onclick=()=>{an=an?0:1;b.textContent=an?'Föhn aus':'Föhn an';if(still){w=an;m()}else if(!lauf){lauf=1;s()}};addEventListener('resize',g);g()</script>
+<footer class="fuss">
+<details><summary>Impressum</summary><p>Hair Studio Lou GmbH, Bahnhofstrasse 4, 2542 Pieterlen. Telefon 032 377 11 85.<br>Entwurf von Rouven Kohler, nicht im Auftrag des Betriebs erstellt.</p></details>
+<details><summary>Datenschutz</summary><p>Diese Seite setzt keine Cookies und lädt nichts von Dritten. Der Entwurf liegt bei GitHub, dort wird beim Aufruf die IP-Adresse verarbeitet.</p></details>
+</footer>
+</body>
+</html>
